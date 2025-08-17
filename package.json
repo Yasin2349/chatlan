@@ -1,0 +1,32 @@
+{
+  "name": "nuxt-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "network": "nuxt dev --host 0.0.0.0 --port 500",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@heroicons/vue": "^2.2.0",
+    "@nlpjs/basic": "^5.0.0-alpha.5",
+    "express": "^5.1.0",
+    "fs": "^0.0.1-security",
+    "node-nlp": "^5.0.0-alpha.5",
+    "nuxt": "^4.0.1",
+    "tailwindcss": "^4.1.12",
+    "vue": "^3.5.18",
+    "vue-router": "^4.5.1",
+    "vue3-emoji-picker": "^1.1.8",
+    "ws": "^8.18.3"
+  },
+  "version": "1.0.0",
+  "description": "Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

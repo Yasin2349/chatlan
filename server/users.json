@@ -1,0 +1,26 @@
+[
+  {
+    "username": "س",
+    "password": "س",
+    "color": "#17191c",
+    "banned": true
+  },
+  {
+    "username": "yasin",
+    "password": "ooooooo",
+    "color": "#ff00ff",
+    "banned": false
+  },
+  {
+    "username": "yasin2349",
+    "password": "23498531",
+    "color": "#007bff",
+    "banned": false
+  },
+  {
+    "username": "5t5tg",
+    "password": "rtrt",
+    "color": "#17191c",
+    "banned": true
+  }
+]
